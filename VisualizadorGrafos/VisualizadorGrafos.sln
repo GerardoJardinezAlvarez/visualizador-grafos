@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36915.13 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VisualizadorGrafos.App", "VisualizadorGrafos.App\VisualizadorGrafos.App.csproj", "{A8589AB8-F4D8-4771-A6C0-71ECF3EEA34F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VisualizadorGrafos.Core", "VisualizadorGrafos.Core\VisualizadorGrafos.Core.csproj", "{E45BB0C8-0C57-4E36-8594-B1DC8171B05A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{A8589AB8-F4D8-4771-A6C0-71ECF3EEA34F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A8589AB8-F4D8-4771-A6C0-71ECF3EEA34F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A8589AB8-F4D8-4771-A6C0-71ECF3EEA34F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E45BB0C8-0C57-4E36-8594-B1DC8171B05A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E45BB0C8-0C57-4E36-8594-B1DC8171B05A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E45BB0C8-0C57-4E36-8594-B1DC8171B05A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E45BB0C8-0C57-4E36-8594-B1DC8171B05A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
